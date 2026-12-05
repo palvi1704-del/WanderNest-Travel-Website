@@ -135,7 +135,7 @@ Through this project, I gained practical experience in:
 
 # 👩‍💻 10. DEVELOPER INFORMATION
 
-**Name:** Pallavi Arya
+**Name:** Pallavi 
 
 **Course:** B.Sc. (Hons.) Data Science
 
