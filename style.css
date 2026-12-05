@@ -1,0 +1,1167 @@
+/* =========================================
+   1. GOOGLE FONTS AND GLOBAL SETTINGS
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --navy: #0b2237;
+    --teal: #0c9489;
+    --dark-teal: #090d02;
+    --cream: #fefbed;
+    --white: #fefefe;
+    --gold: #e9e63b;
+    --text: #180b47;
+    --light: #fdffdd;
+    --shadow: 0 10px 30px rgba(1, 12, 23, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--navy);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+html {
+    scroll-padding-top: 90px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-padding {
+    padding: 90px 0;
+}
+
+
+/* =========================================
+   2. NAVIGATION BAR - FLEXBOX
+========================================= */
+
+.header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--white);
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.logo span {
+    color: var(--teal);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--navy);
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: var(--teal);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--teal);
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-button {
+    background: var(--teal);
+    color: var(--white);
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.nav-button:hover {
+    background: var(--navy);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   3. HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 650px;
+    height: 85vh;
+    max-height: 850px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+
+    background:
+        url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1920")
+        center/cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(8, 29, 46, 0.85),
+        rgba(8, 29, 46, 0.35),
+        rgba(8, 29, 46, 0.10)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    animation: fadeUp 1s ease;
+}
+
+.hero-tag {
+    color: #f8f8f8;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 6vw, 78px);
+    line-height: 1.15;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #E9C58B;
+}
+
+.hero-description {
+    font-size: 15px;
+    color: #E4EAF0;
+    max-width: 520px;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.primary-btn {
+    background: var(--teal);
+    color: var(--white);
+}
+
+.primary-btn:hover {
+    background: var(--dark-teal);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(22, 140, 131, 0.3);
+}
+
+.secondary-btn {
+    border: 1px solid var(--white);
+    color: var(--white);
+}
+
+.secondary-btn:hover {
+    background: var(--white);
+    color: var(--navy);
+    transform: translateY(-4px);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #E8E8E8;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   4. TRAVEL SEARCH BOX - FLEXBOX
+========================================= */
+
+.search-section {
+    position: relative;
+    z-index: 5;
+    margin-top: -45px;
+}
+
+.search-box {
+    background: var(--white);
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.search-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.search-item label {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.search-item input,
+.search-item select {
+    border: none;
+    outline: none;
+    font-family: inherit;
+    color: var(--text);
+    font-size: 12px;
+    background: transparent;
+    width: 100%;
+    padding: 5px 0;
+}
+
+.search-btn {
+    background: var(--teal);
+    color: var(--white);
+    padding: 14px 20px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.3s ease;
+}
+
+.search-btn:hover {
+    background: var(--navy);
+    transform: scale(1.04);
+}
+
+
+/* =========================================
+   5. COMMON SECTION HEADING
+========================================= */
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.section-tag {
+    color: var(--teal);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.section-heading h2,
+.about-content h2,
+.contact-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 45px);
+    line-height: 1.25;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 span,
+.about-content h2 span,
+.contact-info h2 span {
+    color: var(--teal);
+}
+
+.section-heading > p:last-child {
+    color: var(--text);
+    font-size: 13px;
+}
+
+
+/* =========================================
+   6. DESTINATIONS - CSS GRID
+========================================= */
+
+.destinations {
+    background: var(--light);
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.destination-card {
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(16, 42, 67, 0.15);
+}
+
+.destination-image {
+    height: 230px;
+    position: relative;
+    overflow: hidden;
+}
+
+.destination-image img {
+    height: 100%;
+    transition: transform 0.6s ease;
+}
+
+.destination-card:hover .destination-image img {
+    transform: scale(1.12);
+}
+
+.image-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--teal);
+    color: var(--white);
+    padding: 6px 13px;
+    border-radius: 3px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.location {
+    color: var(--teal);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.card-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin: 5px 0;
+}
+
+.card-content p:not(.location) {
+    color: var(--text);
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.card-content a {
+    color: var(--teal);
+    font-size: 12px;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.card-content a:hover {
+    color: var(--navy);
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   7. TRAVEL PACKAGES - CSS GRID
+========================================= */
+
+.packages {
+    background: var(--white);
+}
+
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.package-card {
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: all 0.4s ease;
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(16, 42, 67, 0.16);
+}
+
+.package-card > img {
+    height: 220px;
+    transition: transform 0.5s ease;
+}
+
+.package-card:hover > img {
+    transform: scale(1.05);
+}
+
+.package-info {
+    padding: 22px;
+}
+
+.package-label {
+    display: inline-block;
+    background: #E5F4F1;
+    color: var(--teal);
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.package-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin: 12px 0 5px;
+}
+
+.package-info > p {
+    color: var(--text);
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.package-info ul {
+    margin-bottom: 20px;
+}
+
+.package-info li {
+    font-size: 11px;
+    color: var(--text);
+    padding: 5px 0;
+}
+
+.package-bottom {
+    border-top: 1px solid #E8EDF0;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.package-bottom span {
+    font-size: 11px;
+    color: var(--text);
+}
+
+.package-bottom strong {
+    color: var(--navy);
+    font-size: 16px;
+}
+
+.package-bottom a {
+    color: var(--teal);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   8. ABOUT US - FLEXBOX
+========================================= */
+
+.about {
+    background: var(--cream);
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-image {
+    flex: 1;
+    position: relative;
+}
+
+.about-image > img {
+    height: 480px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.experience-box {
+    position: absolute;
+    right: -20px;
+    bottom: 30px;
+    background: var(--teal);
+    color: var(--white);
+    padding: 20px 28px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow);
+}
+
+.experience-box strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.experience-box span {
+    font-size: 11px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content > p:not(.section-tag) {
+    color: var(--text);
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.about-list {
+    margin: 20px 0 25px;
+}
+
+.about-list li {
+    font-size: 13px;
+    margin: 10px 0;
+    color: var(--navy);
+}
+
+
+/* =========================================
+   9. STATISTICS SECTION - FLEXBOX
+========================================= */
+
+.stats-section {
+    background: var(--navy);
+    padding: 55px 0;
+}
+
+.stats-grid {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.stat h3 {
+    color: #E9C58B;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+}
+
+.stat p {
+    color: #E3EAF0;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   10. SPECIAL OFFER - BACKGROUND GRADIENT
+========================================= */
+
+.offer-section {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+
+    background:
+        linear-gradient(
+            rgba(8, 29, 46, 0.78),
+            rgba(8, 29, 46, 0.78)
+        ),
+        url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1600")
+        center/cover no-repeat;
+}
+
+.offer-content > p {
+    color: #E9C58B;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.offer-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.offer-content > span {
+    color: #E1E8EF;
+    font-size: 13px;
+}
+
+.offer-btn {
+    display: table;
+    margin: 28px auto 0;
+    background: var(--teal);
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.offer-btn:hover {
+    background: var(--white);
+    color: var(--navy);
+    transform: scale(1.06);
+}
+
+
+/* =========================================
+   11. TESTIMONIALS - CSS GRID
+========================================= */
+
+.testimonials {
+    background: var(--light);
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.testimonial-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-8px);
+}
+
+.stars {
+    color: var(--gold);
+    font-size: 18px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.testimonial-card p {
+    color: var(--text);
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.testimonial-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+}
+
+.testimonial-card span {
+    font-size: 11px;
+    color: var(--teal);
+}
+
+
+/* =========================================
+   12. CONTACT SECTION - FLEXBOX
+========================================= */
+
+.contact-section {
+    background: var(--cream);
+}
+
+.contact-container {
+    display: flex;
+    gap: 65px;
+    align-items: flex-start;
+}
+
+.contact-info {
+    flex: 1;
+    padding-top: 30px;
+}
+
+.contact-info > p:not(.section-tag) {
+    color: var(--text);
+    font-size: 13px;
+    margin: 20px 0;
+}
+
+.contact-info ul li {
+    margin: 17px 0;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.contact-form {
+    flex: 1;
+    background: var(--white);
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.contact-form h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin-bottom: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid #DDE5EB;
+    border-radius: 5px;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+    background: #FAFCFD;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px rgba(22, 140, 131, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-row .form-group {
+    flex: 1;
+    min-width: 0;
+}
+
+.submit-btn {
+    width: 100%;
+    border: none;
+    background: var(--teal);
+    color: var(--white);
+    padding: 15px;
+    border-radius: 5px;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background: var(--navy);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(16, 42, 67, 0.2);
+}
+
+
+/* =========================================
+   13. FOOTER - FLEXBOX
+========================================= */
+
+.footer {
+    background: #0B2034;
+    color: var(--white);
+    padding-top: 60px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 45px;
+}
+
+.footer-about {
+    max-width: 260px;
+}
+
+.footer-logo {
+    color: var(--white);
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.footer-about p {
+    color: #B7C5D0;
+    font-size: 12px;
+}
+
+.footer-links h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    margin-bottom: 17px;
+}
+
+.footer-links li {
+    margin: 10px 0;
+}
+
+.footer-links a {
+    color: #B7C5D0;
+    font-size: 12px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #E9C58B;
+    padding-left: 5px;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.copyright p,
+.copyright a {
+    color: #B7C5D0;
+    font-size: 11px;
+}
+
+.copyright a:hover {
+    color: var(--white);
+}
+
+
+/* =========================================
+   14. ANIMATION
+========================================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   15. TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 992px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px 0;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .destination-grid,
+    .package-grid,
+    .testimonial-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-container,
+    .contact-container {
+        gap: 35px;
+    }
+
+    .footer-container {
+        flex-wrap: wrap;
+    }
+
+    .search-box {
+        flex-wrap: wrap;
+    }
+
+    .search-item {
+        flex: 1 1 40%;
+    }
+}
+
+
+/* =========================================
+   16. MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .nav-links {
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .nav-button {
+        padding: 9px 17px;
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 580px;
+        height: 75vh;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .hero-tag {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .hero-bottom {
+        font-size: 9px;
+        gap: 10px;
+    }
+
+    .search-section {
+        margin-top: -25px;
+    }
+
+    .search-box {
+        padding: 20px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-item {
+        width: 100%;
+        flex: 1;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #E8EDF0;
+    }
+
+    .search-btn {
+        text-align: center;
+    }
+
+    .destination-grid,
+    .package-grid,
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-image {
+        height: 240px;
+    }
+
+    .about-container,
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .about-image,
+    .about-content,
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .about-image > img {
+        height: 320px;
+    }
+
+    .experience-box {
+        right: 5px;
+        bottom: 15px;
+    }
+
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .stat h3 {
+        font-size: 30px;
+    }
+
+    .offer-section {
+        min-height: 380px;
+    }
+
+    .offer-content h2 {
+        font-size: 36px;
+    }
+
+    .contact-form {
+        padding: 23px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-about {
+        max-width: 100%;
+    }
+
+    .copyright {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================
+   17. ACCESSIBILITY AND REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}

@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust</title>
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <meta name="description"
+            content="WanderNest - Discover beautiful destinations and plan unforgettable holidays with our travel experts.">
+
+        <title>WanderNest | Explore Beyond Boundaries</title>
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+
+        <!-- External CSS -->
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <!-- ================= NAVIGATION ================= -->
+
+        <header class="header" id="home">
+
+            <nav class="navbar container">
+
+                <a href="#home" class="logo">
+                    Wander<span>Nest.</span>
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#packages">Packages</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <a href="#contact" class="nav-button">
+                    Plan Your Trip
+                </a>
+
+            </nav>
+
+        </header>
+
+
+        <main>
+
+            <!-- ================= HERO SECTION ================= -->
+
+            <section class="hero">
+
+                <div class="hero-overlay"></div>
+
+                <div class="hero-content container">
+
+                    <p class="hero-tag">YOUR JOURNEY BEGINS HERE</p>
+
+                    <h1>
+                        Explore Beyond
+                        <span>Boundaries.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Discover breathtaking destinations,
+                        experience new cultures and create
+                        memories that last a lifetime.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#destinations" class="primary-btn">
+                            Explore Destinations
+                        </a>
+
+                        <a href="#about" class="secondary-btn">
+                            Discover More
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="hero-bottom container">
+                    <span>✦ Explore the extraordinary</span>
+                    <span>Travel • Discover • Experience</span>
+                </div>
+
+            </section>
+
+
+            <!-- ================= TRAVEL SEARCH ================= -->
+
+            <section class="search-section container">
+
+                <div class="search-box">
+
+                    <div class="search-item">
+                        <label for="destination">Destination</label>
+
+                        <select id="destination" name="destination">
+                            <option value="">Where to go?</option>
+                            <option>Bali</option>
+                            <option>Paris</option>
+                            <option>Switzerland</option>
+                            <option>Dubai</option>
+                            <option>Manali</option>
+                        </select>
+                    </div>
+
+                    <div class="search-item">
+                        <label for="travel-date">Travel Date</label>
+                        <input type="date" id="travel-date">
+                    </div>
+
+                    <div class="search-item">
+                        <label for="travellers">Travellers</label>
+                        <select id="travellers">
+                            <option>1 Person</option>
+                            <option>2 People</option>
+                            <option>3 People</option>
+                            <option>4+ People</option>
+                        </select>
+                    </div>
+
+                    <a href="#contact" class="search-btn">
+                        Plan My Trip →
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= DESTINATIONS ================= -->
+
+            <section class="destinations section-padding" id="destinations">
+
+                <div class="container">
+
+                    <div class="section-heading">
+
+                        <p class="section-tag">EXPLORE THE WORLD</p>
+
+                        <h2>Popular <span>Destinations</span></h2>
+
+                        <p>
+                            Find your perfect escape from beautiful
+                            beaches to breathtaking mountains.
+                        </p>
+
+                    </div>
+
+
+                    <div class="destination-grid">
+
+                        <article class="destination-card">
+
+                            <div class="destination-image">
+                                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800"
+                                    alt="Beautiful tropical island in Bali">
+
+                                <span class="image-tag">Popular</span>
+                            </div>
+
+                            <div class="card-content">
+                                <p class="location">INDONESIA</p>
+                                <h3>Bali</h3>
+                                <p>Discover tropical beaches and peaceful island escapes.</p>
+                                <a href="#contact">Explore More →</a>
+                            </div>
+
+                        </article>
+
+
+                        <article class="destination-card">
+
+                            <div class="destination-image">
+                                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800"
+                                    alt="Eiffel Tower in Paris">
+
+                                <span class="image-tag">Romantic</span>
+                            </div>
+
+                            <div class="card-content">
+                                <p class="location">FRANCE</p>
+                                <h3>Paris</h3>
+                                <p>Experience art, culture and unforgettable city views.</p>
+                                <a href="#contact">Explore More →</a>
+                            </div>
+
+                        </article>
+
+
+                        <article class="destination-card">
+
+                            <div class="destination-image">
+                                <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800"
+                                    alt="Beautiful snowy mountain landscape">
+
+                                <span class="image-tag">Adventure</span>
+                            </div>
+
+                            <div class="card-content">
+                                <p class="location">SWITZERLAND</p>
+                                <h3>Switzerland</h3>
+                                <p>Explore magical mountains and stunning landscapes.</p>
+                                <a href="#contact">Explore More →</a>
+                            </div>
+
+                        </article>
+
+
+                        <article class="destination-card">
+
+                            <div class="destination-image">
+                                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800"
+                                    alt="Modern skyline of Dubai">
+
+                                <span class="image-tag">Luxury</span>
+                            </div>
+
+                            <div class="card-content">
+                                <p class="location">UNITED ARAB EMIRATES</p>
+                                <h3>Dubai</h3>
+                                <p>Enjoy luxury shopping and incredible architecture.</p>
+                                <a href="#contact">Explore More →</a>
+                            </div>
+
+                        </article>
+
+
+                        <article class="destination-card">
+
+                            <div class="destination-image">
+                                <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800"
+                                    alt="Beautiful mountain scenery in Manali">
+
+                                <span class="image-tag">Nature</span>
+                            </div>
+
+                            <div class="card-content">
+                                <p class="location">INDIA</p>
+                                <h3>Manali</h3>
+                                <p>Escape into peaceful mountains and fresh mountain air.</p>
+                                <a href="#contact">Explore More →</a>
+                            </div>
+
+                        </article>
+
+
+                        <article class="destination-card">
+
+                            <div class="destination-image">
+                                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800"
+                                    alt="Beautiful tropical beach in Goa">
+
+                                <span class="image-tag">Beach Life</span>
+                            </div>
+
+                            <div class="card-content">
+                                <p class="location">INDIA</p>
+                                <h3>Goa</h3>
+                                <p>Enjoy golden beaches and relaxing coastal holidays.</p>
+                                <a href="#contact">Explore More →</a>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= PACKAGES ================= -->
+
+            <section class="packages section-padding" id="packages">
+
+                <div class="container">
+
+                    <div class="section-heading">
+
+                        <p class="section-tag">TRAVEL YOUR WAY</p>
+
+                        <h2>Our Best <span>Travel Packages</span></h2>
+
+                        <p>
+                            Carefully planned holidays for every kind
+                            of traveller.
+                        </p>
+
+                    </div>
+
+
+                    <div class="package-grid">
+
+                        <article class="package-card">
+
+                            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=800"
+                                alt="Beautiful coastal Italian village">
+
+                            <div class="package-info">
+
+                                <span class="package-label">BEST SELLER</span>
+
+                                <h3>European Escape</h3>
+
+                                <p>7 Days / 6 Nights</p>
+
+                                <ul>
+                                    <li>✓ Comfortable accommodation</li>
+                                    <li>✓ Guided sightseeing</li>
+                                    <li>✓ Selected meals included</li>
+                                </ul>
+
+                                <div class="package-bottom">
+                                    <span>From <strong>₹45,999</strong></span>
+                                    <a href="#contact">Book Now →</a>
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="package-card">
+
+                            <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800"
+                                alt="Luxury tropical resort swimming pool">
+
+                            <div class="package-info">
+
+                                <span class="package-label">RELAXATION</span>
+
+                                <h3>Tropical Paradise</h3>
+
+                                <p>5 Days / 4 Nights</p>
+
+                                <ul>
+                                    <li>✓ Beachside accommodation</li>
+                                    <li>✓ Island sightseeing</li>
+                                    <li>✓ Breakfast included</li>
+                                </ul>
+
+                                <div class="package-bottom">
+                                    <span>From <strong>₹29,999</strong></span>
+                                    <a href="#contact">Book Now →</a>
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="package-card">
+
+                            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800"
+                                alt="Beautiful snow covered mountain peaks">
+
+                            <div class="package-info">
+
+                                <span class="package-label">ADVENTURE</span>
+
+                                <h3>Mountain Adventure</h3>
+
+                                <p>4 Days / 3 Nights</p>
+
+                                <ul>
+                                    <li>✓ Scenic mountain stay</li>
+                                    <li>✓ Guided nature tours</li>
+                                    <li>✓ Local sightseeing</li>
+                                </ul>
+
+                                <div class="package-bottom">
+                                    <span>From <strong>₹14,999</strong></span>
+                                    <a href="#contact">Book Now →</a>
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= ABOUT US ================= -->
+
+            <section class="about section-padding" id="about">
+
+                <div class="container about-container">
+
+                    <div class="about-image">
+
+                        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1000"
+                            alt="Beautiful lake surrounded by mountains">
+
+                        <div class="experience-box">
+                            <strong>Explore</strong>
+                            <span>Without Limits</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="about-content">
+
+                        <p class="section-tag">ABOUT WANDERNEST</p>
+
+                        <h2>Travel More.<br><span>Worry Less.</span></h2>
+
+                        <p>
+                            At WanderNest, we believe every journey
+                            tells a story. Our goal is to help travellers
+                            discover amazing destinations through
+                            carefully planned and memorable experiences.
+                        </p>
+
+                        <p>
+                            Whether you dream of a peaceful beach holiday,
+                            a mountain adventure or a cultural city tour,
+                            we help you plan your next adventure.
+                        </p>
+
+                        <ul class="about-list">
+                            <li>✓ Personalized travel experiences</li>
+                            <li>✓ Carefully selected destinations</li>
+                            <li>✓ Friendly travel assistance</li>
+                            <li>✓ Flexible holiday packages</li>
+                        </ul>
+
+                        <a href="#contact" class="primary-btn">
+                            Start Your Journey
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= STATISTICS ================= -->
+
+            <section class="stats-section">
+
+                <div class="container stats-grid">
+
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <p>Destinations</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>100+</h3>
+                        <p>Travel Packages</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Happy Travellers</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>24/7</h3>
+                        <p>Travel Assistance</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= SPECIAL OFFER ================= -->
+
+            <section class="offer-section">
+
+                <div class="offer-content container">
+
+                    <p>YOUR NEXT ADVENTURE AWAITS</p>
+
+                    <h2>Make Memories.<br>Not Just Plans.</h2>
+
+                    <span>
+                        Discover a world of experiences with WanderNest.
+                    </span>
+
+                    <a href="#contact" class="offer-btn">
+                        Plan Your Holiday →
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= TESTIMONIALS ================= -->
+
+            <section class="testimonials section-padding">
+
+                <div class="container">
+
+                    <div class="section-heading">
+
+                        <p class="section-tag">TRAVELLER STORIES</p>
+
+                        <h2>Memories That <span>Speak</span></h2>
+
+                        <p>Experiences that make every journey special.</p>
+
+                    </div>
+
+
+                    <div class="testimonial-grid">
+
+                        <article class="testimonial-card">
+
+                            <div class="stars">★★★★★</div>
+
+                            <p>
+                                "The entire trip was beautifully planned.
+                                Everything felt smooth and enjoyable.
+                                A wonderful travel experience!"
+                            </p>
+
+                            <h3>Riya Sharma</h3>
+                            <span>Family Traveller</span>
+
+                        </article>
+
+
+                        <article class="testimonial-card">
+
+                            <div class="stars">★★★★★</div>
+
+                            <p>
+                                "I loved exploring new places with
+                                such a well-organized itinerary.
+                                Definitely an unforgettable holiday."
+                            </p>
+
+                            <h3>Arjun Mehta</h3>
+                            <span>Adventure Traveller</span>
+
+                        </article>
+
+
+                        <article class="testimonial-card">
+
+                            <div class="stars">★★★★★</div>
+
+                            <p>
+                                "The destination recommendations were
+                                amazing. It made planning a holiday
+                                much easier and more enjoyable."
+                            </p>
+
+                            <h3>Neha Verma</h3>
+                            <span>Solo Traveller</span>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= CONTACT FORM ================= -->
+
+            <section class="contact-section section-padding" id="contact">
+
+                <div class="container contact-container">
+
+                    <div class="contact-info">
+
+                        <p class="section-tag">LET'S PLAN TOGETHER</p>
+
+                        <h2>Your Dream Trip<br><span>Starts Here.</span></h2>
+
+                        <p>
+                            Tell us about your dream destination.
+                            Our travel team will help you plan
+                            an unforgettable journey.
+                        </p>
+
+                        <ul>
+                            <li>✉ hello@wandernest.com</li>
+                            <li>☎ +91 98765 43210</li>
+                            <li>⌖ India</li>
+                        </ul>
+
+                    </div>
+
+
+                    <form class="contact-form" action="#" method="get">
+
+                        <h3>Plan Your Trip</h3>
+
+                        <div class="form-group">
+
+                            <label for="name">Full Name</label>
+
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required
+                                minlength="2">
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label 
+                        
+    </body>
+
+    </html>
